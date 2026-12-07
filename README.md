@@ -19,7 +19,7 @@ Find me on [X @nmorton](https://x.com/nmorton), [HODL Juice](https://hodljuice.a
 
 ### Omarchy
 
-- **[Frank for Omarchy](https://github.com/nmorton13/omarchy-frank)**: a hotkey overlay for your todos and notes.
+- **[Meina for Omarchy](https://github.com/nmorton13/omarchy-meina)**: a hotkey overlay for your Meina todos and notes.
 - **[HODL Juice for Omarchy](https://github.com/nmorton13/omarchy-hodljuice)**: Bitcoin podcasts from the desktop.
 - **[Omarchy Bitcoin Bar](https://github.com/nmorton13/omarchy-bitcoin-bar)**: live Bitcoin network stats in the bar.
 - **[Omarchy Bitwarden Overlay](https://github.com/nmorton13/omarchy-bitwarden-overlay)**: Bitwarden access from Omarchy Shell.
