@@ -8,7 +8,7 @@ Find me on [X @nmorton](https://x.com/nmorton), [HODL Juice](https://hodljuice.a
 - **[Meina](https://github.com/nmorton13/meina)** (*Managed Execution, Issues & Next Actions*): one work log for all your AI agents. Notes, todos, blockers and decisions across every project, on Cloudflare.
 - **[sidecast](https://github.com/nmorton13/sidecast)**: a podcast player inside Claude Code.
 - **[Edward](https://github.com/nmorton13/edward)**: a place to keep research, notes, and writing connected.
-- **[Mentat](https://github.com/nmorton13/mentat)**: a local-first tool for capturing and connecting thoughts.
+- **[Mentat](https://github.com/nmorton13/mentat)**: (*Mental Enhancement Node for Thought Analysis and Transformation*): a local-first tool for capturing and connecting thoughts.
 - **[LLM Tools](https://github.com/nmorton13/llm-tools)**: MCP tools for working with agents. *(Outdated now.)*
 
 ### Bitcoin
