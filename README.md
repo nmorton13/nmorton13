@@ -4,8 +4,8 @@ Find me on [X @nmorton](https://x.com/nmorton), [HODL Juice](https://hodljuice.a
 
 ### Tools for AI agents
 
-- **[Frank](https://github.com/nmorton13/frank-memory)**: long-term memory for all your AI agents. A self-hosted memory and skills vault on Cloudflare.<br><sub>*File Repository for Archival Network Knowledge*</sub>
-- **[Meina](https://github.com/nmorton13/meina)**: one work log for all your AI agents. Notes, todos, blockers and decisions across every project, on Cloudflare.<br><sub>*Managed Execution, Issues & Next Actions*</sub>
+- **[Frank](https://github.com/nmorton13/frank-memory)** (*File Repository for Archival Network Knowledge*): long-term memory for all your AI agents. A self-hosted memory and skills vault on Cloudflare.
+- **[Meina](https://github.com/nmorton13/meina)** (*Managed Execution, Issues & Next Actions*): one work log for all your AI agents. Notes, todos, blockers and decisions across every project, on Cloudflare.
 - **[sidecast](https://github.com/nmorton13/sidecast)**: a podcast player inside Claude Code.
 - **[Edward](https://github.com/nmorton13/edward)**: a place to keep research, notes, and writing connected.
 - **[Mentat](https://github.com/nmorton13/mentat)**: a local-first tool for capturing and connecting thoughts.
